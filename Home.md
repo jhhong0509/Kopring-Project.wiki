@@ -1,1 +1,1 @@
-Welcome to the Kopring-Best-Practice wiki!
+코드를 왜 이렇게 짰는지 설명하는 페이지
